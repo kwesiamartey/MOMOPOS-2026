@@ -1,0 +1,578 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="@color/white"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="14dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/btn_arrow_back"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:drawableStart="@drawable/ic_baseline_arrow_back_24"
+            android:drawableTint="@color/black"/>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="right"
+            android:text="Receive Money"
+            android:fontFamily="@font/poppins_bold"
+            android:textColor="@color/black"
+            android:textSize="20sp"/>
+
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center|top">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingLeft="20sp"
+                android:paddingRight="20sp"
+                android:gravity="center|top">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/black"
+                    android:text="Enter amount (GHS)"
+                    android:fontFamily="@font/poppins_bold"
+                    android:gravity="start"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginBottom="10dp"
+                    android:textSize="14sp"/>
+
+                <EditText
+                    android:layout_width="match_parent"
+                    android:layout_height="55dp"
+                    android:hint="GHS"
+                    android:textSize="14sp"
+                    android:inputType="numberDecimal"
+                    android:textColor="@color/placeholder_color"
+                    android:textColorHint="@color/placeholder_color"
+                    android:textCursorDrawable="@null"
+                    android:layout_marginTop="6dp"
+                    android:layout_marginBottom="6dp"
+                    android:background="@drawable/semi_curve_button_with_no_background_xml"
+                    android:fontFamily="@font/poppins_regular"
+                    android:drawablePadding="14sp"
+                    android:id="@+id/txt_amt"
+                    android:padding="12dp"
+                    android:gravity="center|start" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:padding="14dp"
+                android:visibility="gone"
+                android:orientation="vertical"
+                android:background="@null"
+                android:gravity="center">
+
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/ColorDarkGrey"
+                    android:text="Choose Network:"
+                    android:fontFamily="@font/poppins_bold"
+                    android:gravity="start"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="14dp"
+                    android:textSize="20sp"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="65dp"
+                    android:layout_marginTop="6dp"
+                    android:layout_marginBottom="6dp"
+                    android:orientation="horizontal"
+                    android:weightSum="5"
+                    android:src="@drawable/mobile_money" >
+
+                    <LinearLayout
+                        android:id="@+id/mtn"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:padding="4dp"
+                        android:addStatesFromChildren="true"
+                        android:background="@drawable/semi_curved_shape"
+                        android:layout_marginEnd="6dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@color/white"
+                            android:gravity="center"
+                            android:orientation="vertical">
+
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:layout_margin="6dp"
+                                android:scaleType="fitXY"
+                                android:src="@drawable/ic_launcher"/>
+
+                        </LinearLayout>
+
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/vodafone"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:padding="2dp"
+                        android:addStatesFromChildren="true"
+                        android:background="@drawable/semi_curved_shape"
+                        android:layout_marginEnd="6dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@color/white"
+                            android:gravity="center"
+                            android:orientation="vertical">
+
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:layout_margin="6dp"
+                                android:scaleType="centerCrop"
+                                android:src="@drawable/vodafone"/>
+
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/airtel"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:padding="4dp"
+                        android:addStatesFromChildren="true"
+                        android:background="@drawable/semi_curved_shape"
+                        android:layout_marginEnd="6dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@color/white"
+                            android:gravity="center"
+                            android:orientation="vertical">
+
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:layout_margin="6dp"
+                                android:scaleType="fitXY"
+                                android:src="@drawable/airteltigo"/>
+
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/gmoney"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:padding="4dp"
+                        android:addStatesFromChildren="true"
+                        android:background="@drawable/semi_curved_shape"
+                        android:layout_marginEnd="6dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@color/white"
+                            android:gravity="center"
+                            android:orientation="vertical">
+
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:layout_margin="6dp"
+                                android:scaleType="fitXY"
+                                android:src="@drawable/gmoney"/>
+
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/zeepay"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:padding="4dp"
+                        android:addStatesFromChildren="true"
+                        android:background="@drawable/semi_curved_shape">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@color/white"
+                            android:gravity="center"
+                            android:orientation="vertical">
+
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:layout_margin="6dp"
+                                android:scaleType="fitXY"
+                                android:src="@drawable/zeepay"/>
+
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingLeft="20sp"
+                android:paddingRight="20sp"
+                android:gravity="center|top">
+
+                <!-- <EditText
+                     android:layout_width="match_parent"
+                     android:layout_height="wrap_content"
+                     android:hint="Pin Code"
+                     android:textSize="18sp"
+                     android:textStyle="bold"
+                     android:inputType="numberPassword"
+                     android:id="@+id/pin_code"
+                     android:drawablePadding="12sp"
+                     android:drawableLeft="@drawable/ic_fiber_pin_black_24dp" />-->
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/black"
+                    android:text="Enter your mobile number:"
+                    android:fontFamily="@font/poppins_bold"
+                    android:gravity="start"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginBottom="10dp"
+                    android:textSize="14sp"/>
+
+                <EditText
+                    android:id="@+id/txt_mobile_number"
+                    android:layout_width="match_parent"
+                    android:layout_height="55dp"
+                    android:drawablePadding="12sp"
+                    android:gravity="center|start"
+                    android:hint="Eg: 000 000 0000"
+                    android:background="@drawable/semi_curved_shape"
+                    android:fontFamily="@font/poppins_regular"
+                    android:textCursorDrawable="@null"
+                    android:inputType="number"
+                    android:maxLength="10"
+                    android:padding="12dp"
+                    android:textColor="@color/placeholder_color"
+                    android:textColorHint="@color/placeholder_color"
+                    android:layout_marginTop="6dp"
+                    android:layout_marginBottom="6dp"
+                    android:textSize="14sp"/>
+
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingLeft="20sp"
+                android:paddingRight="20sp"
+                android:gravity="center|top">
+
+                <!-- <EditText
+                     android:layout_width="match_parent"
+                     android:layout_height="wrap_content"
+                     android:hint="Pin Code"
+                     android:textSize="18sp"
+                     android:textStyle="bold"
+                     android:inputType="numberPassword"
+                     android:id="@+id/pin_code"
+                     android:drawablePadding="12sp"
+                     android:drawableLeft="@drawable/ic_fiber_pin_black_24dp" />-->
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/black"
+                    android:text="Select network"
+                    android:fontFamily="@font/poppins_bold"
+                    android:gravity="start"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginBottom="10dp"
+                    android:textSize="14sp"/>
+
+                <TextView
+                    android:id="@+id/select_network"
+                    android:layout_width="match_parent"
+                    android:layout_height="55dp"
+                    android:drawablePadding="12sp"
+                    android:gravity="center|start"
+                    android:hint="Select an option"
+                    android:fontFamily="@font/poppins_regular"
+                    android:drawableEnd="@drawable/baseline_arrow_drop_down_24"
+                    android:padding="12dp"
+                    android:background="@drawable/semi_curve_button_with_no_background_xml"
+                    android:textColor="@color/placeholder_color"
+                    android:textColorHint="@color/placeholder_color"
+                    android:layout_marginTop="6dp"
+                    android:layout_marginBottom="6dp"
+                    android:textSize="14sp"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/voucher_in_wrapper"
+                android:visibility="gone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingLeft="20sp"
+                android:paddingRight="20sp"
+                android:gravity="center|top">
+
+                <!-- <EditText
+                     android:layout_width="match_parent"
+                     android:layout_height="wrap_content"
+                     android:hint="Pin Code"
+                     android:textSize="18sp"
+                     android:textStyle="bold"
+                     android:inputType="numberPassword"
+                     android:id="@+id/pin_code"
+                     android:drawablePadding="12sp"
+                     android:drawableLeft="@drawable/ic_fiber_pin_black_24dp" />-->
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/ColorDarkGrey"
+                    android:text="Voucher Code / Pin"
+                    android:fontFamily="@font/poppins_bold"
+                    android:gravity="start"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginBottom="10dp"
+                    android:textSize="16sp"/>
+
+                <EditText
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Voucher / Pin Code"
+                    android:textColor="@color/ColorDarkGrey"
+                    android:textAlignment="center"
+                    android:padding="12dp"
+                    android:drawablePadding="12sp"
+                    android:layout_marginTop="6dp"
+                    android:layout_marginBottom="6dp"
+                    android:textSize="16sp"
+                    android:inputType="number"
+                    android:background="@drawable/semi_curve_button_with_no_background_xml"
+                    android:id="@+id/txt_voucher"
+                    android:gravity="center|start"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingLeft="20sp"
+                android:paddingRight="20sp"
+                android:gravity="center|top">
+
+                <!-- <EditText
+                     android:layout_width="match_parent"
+                     android:layout_height="wrap_content"
+                     android:hint="Pin Code"
+                     android:textSize="18sp"
+                     android:textStyle="bold"
+                     android:inputType="numberPassword"
+                     android:id="@+id/pin_code"
+                     android:drawablePadding="12sp"
+                     android:drawableLeft="@drawable/ic_fiber_pin_black_24dp" />-->
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/black"
+                    android:text="Description"
+                    android:fontFamily="@font/poppins_bold"
+                    android:gravity="start"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginBottom="10dp"
+                    android:textSize="14sp"/>
+
+                <EditText
+                    android:id="@+id/descripti"
+                    android:layout_width="match_parent"
+                    android:layout_height="105dp"
+                    android:drawablePadding="12sp"
+                    android:gravity="center|start"
+                    android:hint="Payment description"
+                    android:background="@drawable/semi_curved_shape"
+                    android:textCursorDrawable="@null"
+                    android:fontFamily="@font/poppins_regular"
+                    android:maxLength="20"
+                    android:padding="12dp"
+                    android:textColor="@color/placeholder_color"
+                    android:textColorHint="@color/placeholder_color"
+                    android:layout_marginTop="6dp"
+                    android:layout_marginBottom="6dp"
+                    android:textSize="14sp"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/gmoney_wrapper"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:visibility="gone"
+                android:layout_weight="1"
+                android:padding="20sp"
+                android:gravity="center|top">
+
+                <!-- <EditText
+                     android:layout_width="match_parent"
+                     android:layout_height="wrap_content"
+                     android:hint="Pin Code"
+                     android:textSize="18sp"
+                     android:textStyle="bold"
+                     android:inputType="numberPassword"
+                     android:id="@+id/pin_code"
+                     android:drawablePadding="12sp"
+                     android:drawableLeft="@drawable/ic_fiber_pin_black_24dp" />-->
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/ColorDarkGrey"
+                    android:text="Enter pin:"
+                    android:fontFamily="@font/poppins_bold"
+                    android:gravity="start"
+                    android:layout_marginBottom="14dp"
+                    android:textStyle="bold"
+                    android:textSize="18sp"/>
+
+                <EditText
+                    android:id="@+id/txt_pin_number"
+                    android:layout_width="match_parent"
+                    android:layout_height="55dp"
+                    android:drawablePadding="12sp"
+                    android:gravity="center|start"
+                    android:hint="Pin"
+                    android:background="@drawable/semi_curved_shape"
+                    android:backgroundTint="@color/white"
+                    android:textCursorDrawable="@null"
+                    android:inputType="number"
+                    android:maxLength="10"
+                    android:padding="12dp"
+                    android:textColor="@color/ColorDarkGrey"
+                    android:textColorHint="@color/ColorDarkGrey"
+                    android:layout_marginTop="6dp"
+                    android:layout_marginBottom="6dp"
+                    android:textSize="16sp"/>
+
+            </LinearLayout>
+
+            <!--<LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center">
+                <ProgressBar
+                    android:visibility="invisible"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:id="@+id/mobile_payment_progressBar"/>
+            </LinearLayout>-->
+
+            <Spinner
+                android:id="@+id/rSwitch"
+                android:padding="8dp"
+                android:layout_marginTop="6dp"
+                android:layout_marginBottom="6dp"
+                style="@style/spinnerTheme"
+                android:maxLines="1"
+                android:visibility="gone"
+                android:background="@drawable/semi_curved_shape"
+                android:backgroundTint="@color/white"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:id="@+id/rSwitch_text"
+                android:textColor="#3F51B5"
+                android:textSize="13sp"
+                android:visibility="gone"
+                android:gravity="center"/>
+
+        </LinearLayout>
+
+
+    </ScrollView>
+
+    <TextView
+        android:id="@+id/btn_mobile_payment_continue"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/circle_shape"
+        android:backgroundTint="@color/blue"
+        android:text="Continue"
+        android:gravity="center"
+        android:padding="11dp"
+        android:fontFamily="@font/poppins_bold"
+        android:textColor="@color/white"
+        android:letterSpacing="0.11"
+        android:textSize="16sp"
+        android:layout_margin="20dp"
+        android:textStyle="bold"  />
+
+
+</LinearLayout>
+
+
+
+

@@ -1,0 +1,555 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- <LinearLayout
+             android:id="@+id/linearLayout1"
+             android:layout_width="match_parent"
+             android:layout_height="40.0dip"
+             android:background="#FFFFFF"
+             android:layout_margin="2dp">
+
+         <Button
+                 android:id="@+id/btnBluetoothe"
+                 android:layout_width="match_parent"
+                 android:layout_height="match_parent"
+                 android:layout_weight="1.0"
+                 android:background="#ccc"
+                 android:gravity="center"
+                 android:text="@string/bluetooth"
+                 android:textColor="#000000"
+                 android:textSize="20.0dip" />
+
+         <Button
+                 android:id="@+id/btnWifie"
+                 android:layout_width="match_parent"
+                 android:layout_height="match_parent"
+                 android:layout_weight="1.0"
+                 android:background="#ccc"
+                 android:gravity="center"
+                 android:text="@string/wifi"
+                 android:textColor="#000000"
+                 android:textSize="20.0dip" />
+
+         <Button
+                 android:id="@+id/btnUsbe"
+                 android:layout_width="match_parent"
+                 android:layout_height="match_parent"
+                 android:layout_weight="1.0"
+                 android:background="#ccc"
+                 android:gravity="center"
+                 android:text="@string/usb"
+                 android:textColor="#000000"
+                 android:textSize="20.0dip" />
+     </LinearLayout>
+
+     <LinearLayout
+             android:orientation="horizontal"
+             android:layout_width="match_parent"
+             android:layout_height="wrap_content"
+             android:layout_margin="2dp"
+             android:clickable="true"
+             android:background="#0FEA18">
+
+         <TextView
+                 android:id="@+id/connect_state"
+                 android:layout_width="0dp"
+                 android:layout_height="50dp"
+                 android:layout_marginLeft="10dp"
+                 android:layout_weight="1.0"
+                 android:gravity="center_vertical"
+                 android:text="@string/connect"
+                 android:textColor="#000"
+
+                 />
+
+         <LinearLayout
+                 android:orientation="vertical"
+                 android:layout_width="0dp"
+                 android:layout_height="50dp"
+                 android:layout_marginLeft="10dp"
+                 android:layout_weight="2.0">
+
+             <TextView
+                     android:id="@+id/connect_namee"
+                     android:layout_width="match_parent"
+                     android:layout_height="50dp"
+                     android:layout_marginLeft="10dp"
+                     android:layout_weight="1.0"
+                     android:gravity="center_vertical"
+                     android:text="名称"
+                     android:textColor="#000"
+
+                     />
+
+             <TextView
+                     android:id="@+id/connect_addresse"
+                     android:layout_width="match_parent"
+                     android:layout_height="50dp"
+                     android:layout_marginLeft="10dp"
+                     android:layout_weight="1.0"
+                     android:gravity="center_vertical"
+                     android:text="地址"
+                     android:textColor="#000" />
+
+
+         </LinearLayout>
+
+     </LinearLayout>-->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        android:orientation="vertical"
+        android:gravity="start|center">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="12dp"
+            android:padding="12dp">
+            <TextView
+                android:id="@+id/dDate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="18.10.233"
+                android:background="@drawable/semi_curved_shape"
+                android:backgroundTint="@color/white"
+                android:padding="8dp"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:paddingBottom="4dp"
+                android:paddingTop="12dp"
+                android:textColor="#000" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Transaction Approved"
+                android:background="@drawable/semi_curved_shape"
+                android:backgroundTint="@color/ColorGreen"
+                android:padding="8dp"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:paddingBottom="4dp"
+                android:paddingTop="12dp"
+                android:textColor="@color/white" />
+
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:padding="12dp"
+        android:orientation="vertical"
+        android:gravity="start">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="PAYMENT RECEIPT"
+                android:fontFamily="@font/poppins_bold"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:padding="2dp"
+                android:textSize="20dp"
+                android:textColor="@color/black" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:textSize="14sp"
+                android:padding="2dp"
+                android:singleLine="true"
+                android:textStyle="bold"
+                android:fontFamily="@font/poppins_regular"
+                android:textColor="@color/black"
+                android:ellipsize="end"
+                android:text=" - - - - - - - - - - - - - - - - - -  "
+                />
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="13dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Company name: "
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp"
+                android:fontFamily="@font/poppins_regular"
+                android:textSize="15sp"
+                android:textStyle="normal"
+                android:textColor="@color/ColorDarkGrey" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"/>
+
+            <TextView
+                android:id="@+id/txt_compnay_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/poppins_bold"
+                android:text="12365478956"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp"
+                android:textSize="13sp"
+                android:ellipsize="end"
+                android:textStyle="normal"
+                android:textColor="@color/black" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="13dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Trasaction id: "
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp"
+                android:fontFamily="@font/poppins_regular"
+                android:textSize="15sp"
+                android:textStyle="normal"
+                android:textColor="@color/ColorDarkGrey" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"/>
+
+            <TextView
+                android:id="@+id/txt_successfull_payment_transaction_id"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="12365478956"
+                android:fontFamily="@font/poppins_bold"
+                android:padding="4dp"
+                android:paddingTop="4dp"
+                android:ellipsize="end"
+                android:paddingBottom="4dp"
+                android:textSize="13sp"
+                android:textStyle="normal"
+                android:textColor="@color/black" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="13dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Merchant Id"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp"
+                android:textSize="15sp"
+                android:fontFamily="@font/poppins_regular"
+                android:textStyle="normal"
+                android:textColor="@color/ColorDarkGrey" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"/>
+            <TextView
+                android:id="@+id/txt_successfull_payment_merchant_id"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0000000000000"
+                android:ellipsize="end"
+                android:fontFamily="@font/poppins_bold"
+                android:padding="4dp"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp"
+                android:textSize="13sp"
+                android:textStyle="normal"
+                android:textColor="#000" />
+
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="13dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Network Operator"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp"
+                android:textSize="15sp"
+                android:fontFamily="@font/poppins_regular"
+                android:textStyle="normal"
+                android:textColor="@color/ColorDarkGrey" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"/>
+
+            <TextView
+                android:id="@+id/txt_successfull_payment_operator"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="MTN"
+                android:fontFamily="@font/poppins_bold"
+                android:padding="4dp"
+                android:ellipsize="end"
+                android:textSize="13sp"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp"
+                android:textStyle="normal"
+                android:textColor="@color/black" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="13dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Subsriber Number"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp"
+                android:textSize="15sp"
+                android:fontFamily="@font/poppins_regular"
+                android:textStyle="normal"
+                android:textColor="@color/ColorDarkGrey" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"/>
+
+            <TextView
+                android:id="@+id/txt_successfull_payment_subscriber_number"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0548984777"
+                android:fontFamily="@font/poppins_bold"
+                android:padding="4dp"
+                android:ellipsize="end"
+                android:textSize="13sp"
+                android:textStyle="normal"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp"
+                android:textColor="@color/black"  />
+
+        </LinearLayout>
+
+
+
+        <TextView
+            android:id="@+id/txt_successfull_payment_approved"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:padding="4dp"
+            android:visibility="gone"
+            android:text="Approved: Transaction Successful!"
+            android:textSize="15sp"
+            android:textStyle="normal"
+            android:paddingTop="4dp"
+            android:paddingBottom="4dp"
+            android:textColor="@color/ColorDarkGrey"  />
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="13dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Desceiption"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp"
+                android:fontFamily="@font/poppins_regular"
+                android:textSize="15sp"
+                android:textStyle="normal"
+                android:textColor="@color/ColorDarkGrey" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"/>
+
+            <TextView
+                android:id="@+id/txt_successfull_payment_desc"
+                android:layout_width="190dp"
+                android:layout_height="wrap_content"
+                android:padding="4dp"
+                android:text="Mobile Money Payment from 233249360334 to BiggBuddy Limited"
+                android:textSize="13sp"
+                android:ellipsize="end"
+                android:gravity="end"
+                android:fontFamily="@font/poppins_bold"
+                android:textStyle="normal"
+                android:textColor="@color/black"  />
+
+        </LinearLayout>
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:textSize="14sp"
+            android:padding="2dp"
+            android:textStyle="bold"
+            android:singleLine="true"
+            android:fontFamily="@font/poppins_regular"
+            android:textColor="@color/black"
+            android:ellipsize="end"
+            android:text =" - - - - - - - - - - - - - - - - - - "
+            />
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="13dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Amount"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp"
+                android:fontFamily="@font/poppins_regular"
+                android:textSize="15sp"
+                android:textStyle="normal"
+                android:textColor="@color/ColorDarkGrey" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"/>
+
+            <TextView
+                android:id="@+id/txt_successfull_payment_amount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/poppins_bold"
+                android:text="0.00"
+                android:padding="4dp"
+                android:textSize="16sp"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp"
+                android:textStyle="normal"
+                android:textColor="@color/black" />
+
+        </LinearLayout>
+
+
+
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="12dp"
+        android:orientation="vertical">
+        <LinearLayout
+            android:id="@+id/printTextee"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/circle_shape"
+            android:backgroundTint="@color/ColorGreen"
+            android:layout_marginBottom="16dp"
+            android:gravity="center"
+            android:padding="12dp"
+            android:orientation="horizontal">
+            <ImageView
+                android:layout_width="25dp"
+                android:layout_height="25dp"
+                android:src="@drawable/printer"
+                android:layout_marginRight="14sp"/>
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/poppins_bold"
+                android:gravity="center"
+                android:text="Print Receipt"
+                android:textColor="@color/black"
+                android:textSize="16dp"
+                android:textStyle="normal" />
+
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/btn_success_payment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/circle_shape"
+            android:fontFamily="@font/poppins_bold"
+            android:padding="12dp"
+            android:gravity="center"
+            android:elevation="0dp"
+            android:layout_weight="1"
+            android:layout_margin="6dp"
+            android:text="Go back to Home"
+            android:textColor="@color/black"
+            android:textSize="16dp"
+            android:textStyle="normal" />
+
+
+
+
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,422 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <uses-feature android:name="android.hardware.telephony" android:required="false" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+    <uses-permission android:name="android.permission.CALL_PHONE" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.CHANGE_CONFIGURATION" tools:ignore="ProtectedPermissions" />
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.NFC" />
+    <uses-permission android:name="com.pos.permission.ACCESSORY_DATETIME" />
+    <uses-permission android:name="com.pos.permission.ACCESSORY_LED" />
+    <uses-permission android:name="com.pos.permission.ACCESSORY_BEEP" />
+    <uses-permission android:name="com.pos.permission.CARD_READER_ICC" />
+    <uses-permission android:name="com.pos.permission.CARD_READER_PICC" />
+    <uses-permission android:name="com.pos.permission.CARD_READER_MAG" />
+    <uses-permission android:name="com.pos.permission.COMMUNICATION" />
+    <uses-permission android:name="com.pos.permission.PRINTER" />
+    <uses-permission android:name="com.pos.permission.SECURITY" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.MOUNT_UNMOUNT_FILESYSTEMS" tools:ignore="ProtectedPermissions" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+    <uses-permission android:name="android.permission.BLUETOOTH"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:supportsRtl="false"
+        android:theme="@style/AppTheme"
+        android:usesCleartextTraffic="false"
+        tools:targetApi="31">
+        <activity
+            android:name=".MainActivity"
+            android:configChanges="orientation"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme"
+            tools:ignore="LockedOrientationActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <!--<activity
+            android:name="com.payswitch.momopos.LoginActivity"
+            android:configChanges="orientation"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.NoActionBar"
+            tools:ignore="LockedOrientationActivity" />
+        <activity
+            android:name="com.payswitch.momopos.VerificationCodeActivity"
+            android:configChanges="orientation"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.NoActionBar"
+            tools:ignore="LockedOrientationActivity" />-->
+        <activity
+            android:name="com.payswitch.momopos.ActivityHomePage"
+            android:configChanges="orientation"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.WithActionBar"
+            tools:ignore="Instantiatable,LockedOrientationActivity" />
+        <!--<activity
+            android:name="com.payswitch.momopos.UnAuthorizedDeviced"
+            android:configChanges="orientation"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.NoActionBar"
+            tools:ignore="LockedOrientationActivity" />-->
+        <activity
+            android:name="com.payswitch.momopos.Registration"
+            android:configChanges="orientation"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme"
+            tools:ignore="Instantiatable,LockedOrientationActivity" />
+        <!--<activity
+            android:name="com.payswitch.momopos.ActivityBindDevicePage"
+            android:configChanges="orientation"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.NoActionBar"
+            tools:ignore="LockedOrientationActivity" />
+        <activity
+            android:name="com.payswitch.momopos.ResettingActivityVerification"
+            android:configChanges="orientation"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.NoActionBar"
+            tools:ignore="LockedOrientationActivity" />-->
+        <activity
+            android:name="com.payswitch.momopos.ExistingAccountButNotOnMpos"
+            android:configChanges="orientation"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme"
+            tools:ignore="Instantiatable,LockedOrientationActivity" />
+        <activity
+            android:name="com.payswitch.momopos.ActivityRegistration"
+            android:configChanges="orientation"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme"
+            tools:ignore="Instantiatable,LockedOrientationActivity" />
+        <activity
+            android:name="com.payswitch.momopos.ActivityCheckTrasactionStatusLive"
+            android:configChanges="orientation"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme"
+            tools:ignore="Instantiatable,LockedOrientationActivity" />
+        <activity
+            android:name="com.payswitch.momopos.DailySalesBarChart"
+            android:configChanges="orientation"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme"
+            tools:ignore="Instantiatable,LockedOrientationActivity" />
+        <activity
+            android:name="com.payswitch.momopos.ActivityFinishedRegistration"
+            android:configChanges="orientation"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme"
+            tools:ignore="Instantiatable,LockedOrientationActivity" />
+        <activity
+            android:name="com.payswitch.momopos.AccountNotCompleted"
+            android:configChanges="orientation"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme"
+            tools:ignore="Instantiatable,LockedOrientationActivity" />
+        <activity
+            android:name="com.payswitch.momopos.AccountBlocked"
+            android:configChanges="orientation"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme"
+            tools:ignore="Instantiatable,LockedOrientationActivity" />
+        <activity
+            android:name="com.payswitch.momopos.ActivityMobilePayment"
+            android:configChanges="orientation"
+            android:label="@string/mobile_payment_name"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme"
+            tools:ignore="Instantiatable,LockedOrientationActivity" />
+        <activity
+            android:name="com.payswitch.momopos.ActivitySuccessfulPayment"
+            android:configChanges="orientation"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme"
+            tools:ignore="Instantiatable,LockedOrientationActivity" />
+        <activity
+            android:name="com.payswitch.momopos.ActivitySettlement"
+            android:configChanges="orientation"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme"
+            tools:ignore="Instantiatable,LockedOrientationActivity" />
+        <activity
+            android:name="com.payswitch.momopos.ActivityTransferMoney"
+            android:configChanges="orientation"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme"
+            tools:ignore="Instantiatable,LockedOrientationActivity" />
+        <activity
+            android:name="com.payswitch.momopos.ActivityHistory"
+            android:configChanges="orientation"
+            android:label="Transaction History"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme"
+            tools:ignore="Instantiatable,LockedOrientationActivity" />
+        <activity
+            android:name="com.payswitch.momopos.ActivitySetPinCode"
+            android:configChanges="orientation"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme"
+            tools:ignore="Instantiatable,LockedOrientationActivity" />
+        <activity
+            android:name="com.payswitch.momopos.ActivityUpdatePinCode"
+            android:configChanges="orientation"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme"
+            tools:ignore="Instantiatable,LockedOrientationActivity" />
+        <activity
+            android:name="com.payswitch.momopos.ActivityAllTransaction"
+            android:configChanges="orientation"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme"
+            tools:ignore="Instantiatable,LockedOrientationActivity" />
+        <activity
+            android:name="com.payswitch.momopos.ActivityWithCharges"
+            android:configChanges="orientation"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme"
+            tools:ignore="Instantiatable,LockedOrientationActivity" />
+        <activity
+            android:name="com.payswitch.momopos.ActivityWithNoCharges"
+            android:configChanges="orientation"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme"
+            tools:ignore="Instantiatable,LockedOrientationActivity" />
+        <activity
+            android:name="com.payswitch.momopos.ActivityFailedPayment"
+            android:configChanges="orientation"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme"
+            tools:ignore="Instantiatable,LockedOrientationActivity" />
+        <activity
+            android:name="com.payswitch.momopos.ActivityFullHistory_Details"
+            android:configChanges="orientation"
+            android:screenOrientation="portrait"
+            tools:ignore="Instantiatable,LockedOrientationActivity" />
+        <activity
+            android:name="com.payswitch.momopos.ActivityChectkHistoryStatus"
+            android:configChanges="orientation"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme"
+            tools:ignore="Instantiatable,LockedOrientationActivity" />
+        <activity
+            android:name="com.payswitch.momopos.ActivitySettlementHistory"
+            android:configChanges="orientation"
+            android:label="Settlement History"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme"
+            tools:ignore="Instantiatable,LockedOrientationActivity" />
+        <activity
+            android:name="com.payswitch.momopos.ActivitySettlementHistoryDetails"
+            android:configChanges="orientation"
+            android:label="Settlement History"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme"
+            tools:ignore="Instantiatable,LockedOrientationActivity" />
+        <activity
+            android:name="com.payswitch.momopos.InitiateBankTransfer"
+            android:configChanges="orientation"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme"
+            tools:ignore="Instantiatable,LockedOrientationActivity" />
+        <activity
+            android:name="com.payswitch.momopos.ActivityPendingAuthorization"
+            android:configChanges="orientation"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme"
+            tools:ignore="Instantiatable,LockedOrientationActivity" />
+        <activity
+            android:name="com.payswitch.momopos.ActivityBankProcessingTransfer"
+            android:configChanges="orientation"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme"
+            tools:ignore="Instantiatable,LockedOrientationActivity" />
+        <activity
+            android:name="com.payswitch.momopos.ActivityNameEnguiry"
+            android:configChanges="orientation"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme"
+            tools:ignore="Instantiatable,LockedOrientationActivity" />
+        <activity
+            android:name="com.payswitch.momopos.ActivitySuccessfulBankTransfer"
+            android:configChanges="orientation"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme"
+            tools:ignore="Instantiatable,LockedOrientationActivity" />
+        <activity
+            android:name="com.payswitch.momopos.ActivityFailedBankTransfer"
+            android:configChanges="orientation"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme"
+            tools:ignore="Instantiatable,LockedOrientationActivity" />
+        <activity
+            android:name="com.payswitch.momopos.ActivityMobileTransfer"
+            android:configChanges="orientation"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme"
+            tools:ignore="Instantiatable,LockedOrientationActivity" />
+        <activity
+            android:name="com.payswitch.momopos.ActivityVerifyMobileTransfer"
+            android:configChanges="orientation"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme"
+            tools:ignore="Instantiatable,LockedOrientationActivity" />
+        <activity
+            android:name="com.payswitch.momopos.ActivityInitiateAirTime"
+            android:configChanges="orientation"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme"
+            tools:ignore="Instantiatable,LockedOrientationActivity" />
+        <activity
+            android:name="com.payswitch.momopos.ActivityAppVersion"
+            android:configChanges="orientation"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme"
+            tools:ignore="Instantiatable,LockedOrientationActivity" />
+        <activity
+            android:name="com.payswitch.momopos.ActivityFinalProcessingAirtime"
+            android:configChanges="orientation"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme"
+            tools:ignore="Instantiatable,LockedOrientationActivity" />
+        <activity
+            android:name="com.payswitch.momopos.ActivitythisweekHistory"
+            android:configChanges="orientation"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme"
+            tools:ignore="Instantiatable,LockedOrientationActivity" />
+        <activity
+            android:name="com.payswitch.momopos.ActivityLastWeek"
+            android:configChanges="orientation"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme"
+            tools:ignore="Instantiatable,LockedOrientationActivity" />
+        <activity
+            android:name="com.payswitch.momopos.ActivityYesterdayHistory"
+            android:configChanges="orientation"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme"
+            tools:ignore="Instantiatable,LockedOrientationActivity" />
+        <activity
+            android:name="com.payswitch.momopos.ActivityThisMonth"
+            android:configChanges="orientation"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme"
+            tools:ignore="Instantiatable,LockedOrientationActivity" />
+        <activity
+            android:name=".PrinterClass.MainAct"
+            android:screenOrientation="portrait"
+            android:theme="@android:style/Theme.Dialog" />
+        <activity
+            android:name=".PrinterClass.BluetoothDeviceList"
+            android:screenOrientation="portrait"
+            android:theme="@android:style/Theme.Dialog" />
+        <activity
+            android:name=".PrinterClass.UsbDeviceList"
+            android:screenOrientation="portrait"
+            android:theme="@android:style/Theme.Dialog" />
+
+        <!--<activity android:name=".PrinterClass.IpAddressEdit"
+                  android:theme="@style/MyDialogStyle" />-->
+        <activity
+            android:name=".PrinterClass.WifiDeviceList"
+            android:screenOrientation="portrait"
+            android:theme="@android:style/Theme.Dialog" />
+
+        <activity android:name=".PrinterClass.HelpActivity" android:screenOrientation="portrait" />
+
+        <activity
+            android:name=".PrinterClass.HelpContentActivity" android:screenOrientation="portrait" />
+        <activity android:name=".ui.SettlementActivity" android:screenOrientation="portrait"
+            android:configChanges="orientation" tools:ignore="LockedOrientationActivity"/>
+        <activity android:name=".ui.ShoppingCartActivity" android:screenOrientation="portrait" />
+        <activity android:name=".ui.HomeActivity" android:screenOrientation="portrait" />
+        <activity android:name=".SuccessfullyCardTransaction" android:screenOrientation="portrait" />
+        <activity android:name=".ActivitySearchtransactionFragment" android:screenOrientation="portrait"/>
+
+
+
+        <activity android:name=".sdkdemo.readcard.ReadCardManager"
+            />
+        <activity android:name=".sdkdemo.readcard.CardReader"
+            />
+        <activity android:name=".sdkdemo.system.SystemActivity"
+            />
+        <activity android:name=".sdkdemo.pin.Pin"
+            android:configChanges="orientation|screenSize"/>
+        <activity android:name=".sdkdemo.readcard.CardReaderNew"
+            />
+        <activity android:name=".sdkdemo.data.DataEnDecrypt"
+            />
+        <activity android:name=".sdkdemo.data.Mac"
+            />
+        <activity android:name=".sdkdemo.key.EraseKeys"
+            />
+        <activity android:name=".sdkdemo.key.KeyManager"
+            />
+        <activity android:name=".sdkdemo.util.keyrandom"
+            />
+        <activity android:name=".sdkdemo.key.KeyEx"
+            />
+        <activity android:name=".sdkdemo.print.BTPrinting"
+            />
+        <activity android:name=".sdkdemo.print.USBPrinting"
+            />
+        <activity android:name=".sdkdemo.dukpt.DUKPT"
+            />
+        <activity android:name=".sdkdemo.trthreeone.TRThreeOne"
+            />
+        <activity android:name=".sdkdemo.print.Printing"
+            />
+        <activity android:name=".sdkdemo.print.PrinterManager"
+            />
+        <activity android:name=".sdkdemo.readcard.IDCardMana"
+            />
+        <activity android:name=".sdkdemo.sp.Spupdate"
+            />
+        <activity android:name=".sdkdemo.dock.DockTest"
+            />
+        <activity android:name=".sdkdemo.dock.Docksendpicture"
+            />
+        <activity android:name=".sdkdemo.dock.Dockupdate"/>
+
+        <activity android:name=".sdkdemo.dock.Docktesttipsshow"
+            />
+        <activity android:name=".sdkdemo.key.CheckkeyExist"
+            />
+        <!--<activity android:name=".emv.EmvActivity" />-->
+        <activity android:name=".sdkdemo.decode.DecodeActivity"
+            />
+        <activity android:name=".sdkdemo.decode.CortexActivity"
+            />
+        <!--<activity android:name=".emv.InputMoneyActivity"/>
+        <activity android:name=".emv.PayActivity" />-->
+        <activity android:name=".sdkdemo.system.ServiceStatus" />
+        <activity android:name=".sdkdemo.rsa.Rsa"/>
+        <receiver
+            android:name=".sdkdemo.MyReceiver"
+            android:exported="true"
+            android:permission="TODO"
+            android:process=":remote" >
+            <intent-filter>
+                <action android:name="com.wpos.cardinfo.callback" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

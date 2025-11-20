@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="15dp"
+        android:background="@color/ColorBlue">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="SELECT PREFERED SERVICE"
+                android:fontFamily="@font/poppins_bold"
+            android:textStyle="normal"
+            android:textColor="@color/ColorWhite"
+            android:textSize="16dp"/>
+    </LinearLayout>
+    <Button
+        android:id="@+id/txt_to_bank_transfer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Bank Transfer"
+        android:drawableLeft="@drawable/icc_account_balance_black_24dp"
+        android:drawableTint="@color/ColorBlue"
+        android:gravity="start"
+        android:drawablePadding="12sp"
+        android:textStyle="normal"
+        android:padding="15dp"
+        android:background="@color/ColorWhite"
+        android:textColor="@color/ColorDarkGrey"
+        android:textSize="14dp"/>
+    <Button
+        android:id="@+id/txt_to_mobile"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Mobile Money Transfer"
+        android:drawableLeft="@drawable/ic_smartphone_blackk_24dp"
+        android:gravity="start"
+        android:drawablePadding="12sp"
+        android:textStyle="normal"
+        android:background="@color/ColorLightGrey"
+        android:padding="15dp"
+        android:textColor="@color/ColorDarkGrey"
+        android:textSize="14sp"/>
+
+
+</LinearLayout>

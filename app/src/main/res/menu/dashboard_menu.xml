@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+            android:id="@+id/notificationBar"
+            android:title="Notify"
+            android:icon="@drawable/ic_notifications"
+            app:showAsAction="never"/>
+    <item
+            android:id="@+id/btn_transaction_history"
+            android:title="Check Transaction History"/>
+ <!--   <item
+            android:id="@+id/btn_check_your_settlement_history"
+            android:title="Check settlement history"/>
+    <item
+            android:id="@+id/btn_check_balance"
+            android:title="Check Balance"/>
+    <item
+            android:id="@+id/btn_update_pin"
+            android:title="Update Pin"/>
+    <item
+            android:id="@+id/btn_unbindd_device"
+            android:title="Unbind Device"/>-->
+    <item
+            android:id="@+id/btn_logout"
+            android:title="Log out"/>
+
+</menu>

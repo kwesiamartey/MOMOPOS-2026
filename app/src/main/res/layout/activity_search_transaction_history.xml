@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:layout_width="match_parent"
+        android:orientation="vertical"
+        android:background="@color/ColorLightGrey"
+        android:layout_height="wrap_content">
+
+    <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Query Transations"
+            android:textStyle="bold"
+            android:background="@color/white"
+            android:textAllCaps="true"
+            android:padding="12dp"
+            android:textSize="18dp"
+            android:ems="10" />
+
+    <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+        <EditText
+                android:layout_height="wrap_content"
+                android:inputType="date"
+                android:hint="eg:2020-02-03"
+                android:background="@color/white"
+                android:ems="10"
+                android:layout_weight="1"
+                android:padding="12dp"
+                android:textSize="14sp"
+                android:id="@+id/startDate"
+                android:layout_width="match_parent"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="12dp"
+                android:layout_marginRight="6dp"
+                app:layout_constraintBottom_toTopOf="@+id/button" />
+
+        <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:padding="6dp"
+                android:textColor="@color/black"
+                android:text="to"/>
+
+        <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="date"
+                android:hint="eg:2020-03-03"
+                android:background="@color/white"
+                android:ems="10"
+                android:textSize="14sp"
+                android:layout_weight="1"
+                android:padding="12dp"
+                android:layout_marginLeft="6dp"
+                android:id="@+id/endDate"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="12dp" />
+
+    </LinearLayout>
+
+
+    <Button
+            android:text="Search"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/buttonSearchTrans"
+            android:background="@color/ColorBlue"
+            android:textStyle="normal"
+            android:textColor="@color/white"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
+            tools:layout_editor_absoluteY="116dp" />
+
+</LinearLayout>

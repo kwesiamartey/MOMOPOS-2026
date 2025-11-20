@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:background="@color/ColorDarkGrey"
+    android:layout_height="match_parent">
+
+    <include
+            android:id="@+id/back"
+            layout="@layout/activity_settlement_header" />
+
+    <!--<TextView
+        android:id="@+id/txt_today"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Todays History"
+        android:textSize="18sp"
+        android:textStyle="normal"
+        android:textColor="@color/ColorDarkGrey"
+        android:background="@color/ColorLightGrey"
+        android:padding="12sp"/>
+
+    <TextView
+        android:id="@+id/txt_yesterday"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Yesterday History"
+        android:textSize="18sp"
+        android:textStyle="normal"
+        android:textColor="@color/ColorDarkGrey"
+        android:padding="12sp"/>
+    <TextView
+        android:id="@+id/txt_this_week"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="This week History"
+        android:textSize="18sp"
+        android:textStyle="normal"
+        android:textColor="@color/ColorDarkGrey"
+        android:background="@color/ColorLightGrey"
+        android:padding="12sp"/>
+    <TextView
+        android:id="@+id/txt_last_week"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="This Last History"
+        android:textSize="18sp"
+        android:textStyle="normal"
+        android:textColor="@color/ColorDarkGrey"
+        android:padding="12sp"/>
+    <TextView
+        android:id="@+id/txt_this_month_history"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="This Month History"
+        android:textSize="18sp"
+        android:textStyle="normal"
+        android:textColor="@color/ColorDarkGrey"
+        android:background="@color/ColorLightGrey"
+        android:padding="12sp"/>-->
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/settlement_stored_history_list_view"
+        android:padding="12sp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+</LinearLayout>

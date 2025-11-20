@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:background="@color/ColorBlue"
+        android:gravity="center">
+        <ImageView
+            android:layout_width="90dp"
+            android:layout_height="90dp"
+            android:src="@drawable/ic_fiber_pinh_black_24dp"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textStyle="bold"
+            android:textColorHint="#fff"
+                android:fontFamily="@font/poppins_bold"
+            android:textColor="#fff"
+            android:textSize="18sp"
+            android:text="Update your pin codde"/>
+
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="15dp"
+        android:orientation="vertical"
+        android:layout_weight="1"
+        android:gravity="center">
+        <EditText
+            android:id="@+id/old_pin_code"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter Old Code"
+            android:inputType="numberPassword"
+                android:fontFamily="@font/poppins_regular"
+            android:drawableLeft="@drawable/ic_fiber_pinh_black_24dp"
+            android:drawablePadding="12dp"
+            android:drawableTint="@color/colorBlack"
+            android:maxLength="4"
+            android:textSize="18sp"
+            android:textColorHint="@color/ColorDarkGrey"
+            android:textColor="@color/ColorDarkGrey"
+            android:textStyle="normal"/>
+        <EditText
+            android:id="@+id/new_pin_code"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter New Pin Code"
+            android:inputType="numberPassword"
+                android:fontFamily="@font/poppins_regular"
+            android:maxLength="4"
+            android:textColorHint="@color/ColorDarkGrey"
+            android:textColor="@color/ColorDarkGrey"
+            android:drawableLeft="@drawable/ic_fiber_pinh_black_24dp"
+            android:drawableTint="@color/colorBlack"
+            android:drawablePadding="12dp"
+            android:textSize="18sp"
+            android:textStyle="normal"/>
+        <EditText
+            android:id="@+id/confirm_pin_code"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="numberPassword"
+            android:maxLength="4"
+            android:hint="Confirm Pin Code"
+                android:fontFamily="@font/poppins_regular"
+            android:textColorHint="@color/ColorDarkGrey"
+            android:textColor="@color/ColorDarkGrey"
+            android:drawableLeft="@drawable/ic_fiber_pinh_black_24dp"
+            android:drawableTint="@color/colorBlack"
+            android:drawablePadding="12dp"
+            android:textSize="18sp"
+            android:textStyle="normal"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:gravity="center|bottom">
+        <Button
+            android:id="@+id/btn_update_old_pin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Update Pin Code"
+                android:fontFamily="@font/poppins_bold"
+            android:textStyle="normal"
+            android:textSize="18sp"
+            android:textColor="@color/ColorWhite"
+            android:background="@color/ColorBlue"
+            android:padding="15dp"/>
+    </LinearLayout>
+
+
+</LinearLayout>

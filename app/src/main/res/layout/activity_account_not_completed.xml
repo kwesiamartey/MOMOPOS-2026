@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:gravity="center">
+        <ImageView
+            android:layout_width="90dp"
+            android:layout_height="90dp"
+            android:layout_marginBottom="20dp"
+            android:src="@drawable/not_complete"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/blue"
+            android:fontFamily="@font/trueno_lt"
+            android:text="Your account is still in process, you will receive a text message with your credentials if the process is complete"
+            android:textSize="14dp"/>
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/e_btn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="13dp"
+        android:fontFamily="@font/trueno_sbd"
+        android:background="@color/blue"
+        android:textColor="#fff"
+        android:padding="16dp"
+        android:text="Sign out now and wait for our reponse"/>
+
+
+</LinearLayout>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto">
+
+
+    <item
+            android:title="Yesterday"
+            android:id="@+id/yesterday_m" />
+    <item
+            android:title="This week"
+            android:id="@+id/thisweek_m" />
+    <item
+            android:title="Last week"
+            android:id="@+id/lastweek_m" />
+    <item
+            android:title="This month"
+            android:id="@+id/thimonth_m" />
+    <item
+            android:id="@+id/searchTransBar"
+            android:title="Type Transaction id"
+            android:icon="@drawable/ic_search"
+            app:showAsAction="ifRoom"
+            app:actionViewClass="androidx.appcompat.widget.SearchView"
+            />
+</menu>

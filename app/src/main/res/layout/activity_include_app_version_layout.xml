@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:background="@color/ColorRed">
+
+        <ImageView
+            android:layout_width="180dp"
+            android:layout_height="180dp"
+            android:src="@drawable/ic_android_black_24dp"/>
+        <TextView
+            android:layout_width="330dp"
+            android:layout_height="wrap_content"
+            android:textColor="@color/ColorWhite"
+            android:padding="12dp"
+            android:textSize="18sp"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:fontFamily="@font/trueno_lt"
+            android:text="The Version of the app you are using is obsolete."/>
+
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center|center_horizontal"
+        android:background="@color/ColorWhite">
+
+        <TextView
+            android:layout_width="350dp"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:textColor="@color/ColorBlue"
+            android:textSize="18sp"
+            android:fontFamily="@font/trueno_lt"
+            android:text="Click on the link below to get current app version"/>
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="90dp"
+            android:src="@drawable/ic_arrow_downward_black_24dp"/>
+
+        <Button
+            android:id="@+id/playstore"
+            android:layout_width="350dp"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:fontFamily="@font/trueno_lt"
+            android:padding="12dp"
+            android:text="@string/Link"/>
+
+    </LinearLayout>
+
+</LinearLayout>

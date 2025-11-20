@@ -1,0 +1,108 @@
+<LinearLayout
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+    <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:id="@+id/linearLayout">
+
+        <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:background="@drawable/shape"
+                android:gravity="center"
+                android:layout_weight="1"
+                android:layout_marginStart="0dp"
+                android:layout_marginEnd="3dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Successful"
+                android:textSize="14dp"
+                android:fontFamily="@font/trueno_sbd"
+                android:textColor="@color/green"
+                android:textStyle="normal" />
+            <TextView
+                    android:id="@+id/txt_success"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:layout_marginTop="6dp"
+                    android:gravity="center"
+                    android:fontFamily="@font/trueno_sbd"
+                    android:text="0"
+                    android:textColor="@color/green"
+                    android:autoSizeTextType="uniform"
+                    android:textStyle="bold" />
+
+
+
+            <TextView
+                android:id="@+id/ss"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:textSize="12dp"
+                android:fontFamily="@font/trueno_lt"
+                android:text="Number of successful transactions"
+                android:textColor="@color/black"
+                android:autoSizeTextType="uniform"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/shape"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:layout_marginStart="0dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Failed"
+                android:fontFamily="@font/trueno_sbd"
+                android:textColor="@color/red"
+                android:textSize="14dp"
+                android:textStyle="normal" />
+
+
+            <TextView
+                    android:id="@+id/txt_failed"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:layout_marginTop="6dp"
+                    android:gravity="center"
+                    android:text="0"
+                    android:fontFamily="@font/trueno_sbd"
+                    android:textColor="@color/red"
+                    android:autoSizeTextType="uniform"
+                    android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/ff"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:textSize="12dp"
+                android:fontFamily="@font/trueno_lt"
+                android:text="Number of failed \ntransactions"
+                android:textColor="@color/black"
+                android:autoSizeTextType="uniform"
+                android:textStyle="bold" />
+
+
+        </LinearLayout>
+
+
+
+    </LinearLayout>
+
+</LinearLayout>

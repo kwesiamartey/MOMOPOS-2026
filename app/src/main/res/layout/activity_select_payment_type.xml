@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="15dp"
+        android:background="@color/ColorBlue">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select preferred service"
+                android:background="@drawable/round_corner_shape"
+                android:backgroundTint="@color/ColorBlue"
+                android:fontFamily="@font/poppins_regular"
+                android:textStyle="bold"
+            android:textColor="@color/ColorWhite"
+            android:textSize="16dp"/>
+    </LinearLayout>
+    <Button
+        android:id="@+id/txt_pay_mobile"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pay with momo"
+        android:drawableLeft="@drawable/icc_account_balance_black_24dp"
+        android:drawableTint="@color/ColorBlue"
+            android:fontFamily="@font/poppins_regular"
+        android:gravity="start"
+        android:drawablePadding="12sp"
+        android:textStyle="normal"
+        android:padding="15dp"
+        android:background="@color/ColorWhite"
+        android:textColor="@color/ColorDarkGrey"
+        android:textSize="14dp"/>
+    <Button
+        android:id="@+id/txt_pay_with_card"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pay with card"
+        android:drawableLeft="@drawable/ic_smartphone_blackk_24dp"
+        android:gravity="start"
+        android:drawablePadding="12sp"
+            android:fontFamily="@font/poppins_regular"
+        android:textStyle="normal"
+        android:background="@color/ColorLightGrey"
+        android:padding="15dp"
+        android:textColor="@color/black"
+        android:textSize="14sp"/>
+
+
+</LinearLayout>

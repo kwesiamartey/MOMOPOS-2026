@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:background="#F6F4F4"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:layout_weight="1"
+        android:paddingBottom="20dp"
+        android:gravity="center">
+
+       <androidx.cardview.widget.CardView
+           android:layout_width="120dp"
+           android:layout_height="120dp"
+           app:cardCornerRadius="100dp"
+           android:elevation="2dp">
+
+           <ImageView
+               android:layout_width="match_parent"
+               android:layout_height="match_parent"
+               android:scaleType="fitCenter"
+               android:src="@drawable/icon" />
+
+       </androidx.cardview.widget.CardView>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <EditText
+                android:id="@+id/p_number"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="12dp"
+                android:elevation="0dp"
+                android:layout_marginBottom="20sp"
+                android:background="@drawable/shape7"
+                android:backgroundTint="@color/ColorWhite"
+                android:cursorVisible="true"
+                android:drawableLeft="@drawable/ic_smartphone_black_24dp"
+                android:drawablePadding="12dp"
+                android:drawableTint="@color/ColorDarkGrey"
+                android:fontFamily="@font/trueno_lt"
+                android:focusable="true"
+                android:hint="Enter Phone Number"
+                android:inputType="number"
+                android:maxLength="10"
+                android:textColor="@color/ColorDarkGrey"
+                android:textColorHint="@color/ColorDarkGrey"
+                android:textSize="18dp"
+                android:textStyle="bold" />
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="12dp"
+                android:fontFamily="@font/trueno_lt"
+                android:text="By entering your phone number you agree to our Terms of Service"
+                android:textColor="@color/ColorDarkGrey"
+                android:textSize="14dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+
+            android:gravity="center">
+
+            <ProgressBar
+                android:id="@+id/progressBarLogin"
+                android:layout_width="45dp"
+                android:layout_height="45dp"
+                android:visibility="invisible" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center|bottom">
+
+            <Button
+                android:id="@+id/login_continue"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/round_corner_shape"
+                android:backgroundTint="@color/ColorBlue"
+                android:text="Continue"
+                android:fontFamily="@font/trueno_sbd"
+                android:elevation="10dp"
+                android:textColor="#fff"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+
+
+
+</LinearLayout>

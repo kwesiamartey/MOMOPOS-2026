@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="14dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:textSize="16sp"
+    android:fontFamily="@font/trueno_lt"
+    android:text="@string/note_key"/>
+
+    <Button
+        android:id="@+id/aid_capk"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/trueno_lt"
+        android:text="@string/emv_aid_capk"/>
+    <Button
+        android:id="@+id/sover"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/trueno_lt"
+        android:text="PayPass Lib version"/>
+    <Button
+        android:id="@+id/trans"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/trueno_lt"
+        android:text="@string/emv_trans"/>
+    <Button
+        android:id="@+id/exit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/trueno_sbd"
+        android:text="@string/exit"/>
+
+</LinearLayout>

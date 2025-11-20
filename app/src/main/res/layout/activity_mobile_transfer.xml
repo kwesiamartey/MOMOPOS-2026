@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@color/ColorBlue"
+        android:layout_weight="1"
+        android:gravity="center">
+
+        <ImageView
+            android:layout_width="100dp"
+            android:layout_height="94dp"
+            android:src="@drawable/ic_transfer_within_a_station_black_24dp" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/ColorWhite"
+            android:text="Momo Transfer"
+                android:fontFamily="@font/trueno_sbd"
+            android:textStyle="bold"
+            android:textSize="18sp"/>
+
+    </LinearLayout>
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#f4ff"/>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_weight="1"
+        android:padding="20sp"
+        android:gravity="center">
+        <!-- <EditText
+             android:layout_width="match_parent"
+             android:layout_height="wrap_content"
+             android:hint="Pin Code"
+             android:textSize="18sp"
+             android:textStyle="bold"
+             android:inputType="numberPassword"
+             android:id="@+id/pin_code"
+             android:drawablePadding="12sp"
+             android:drawableLeft="@drawable/ic_fiber_pin_black_24dp" />-->
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="App pin Code"
+            android:textSize="18sp"
+            android:padding="15sp"
+            android:textStyle="bold"
+            android:id="@+id/txxt_pin_number"
+            android:background="@drawable/semi_curved_shape"
+            android:textColor="@color/ColorDarkGrey"
+            android:textColorHint="@color/ColorDarkGrey"
+            android:fontFamily="@font/trueno_lt"
+            android:layout_marginBottom="12dp"
+            android:drawablePadding="12sp"
+            android:inputType="numberPassword"
+            android:drawableLeft="@drawable/ic_fiber_pin_black_24dp"
+            android:gravity="start" />
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Recipient Mobile Number"
+            android:textSize="18sp"
+            android:textAlignment="center"
+            android:padding="15sp"
+            android:textStyle="bold"
+            android:id="@+id/txxt_mobile_number"
+            android:drawablePadding="12sp"
+            android:inputType="number"
+            android:textColor="@color/ColorDarkGrey"
+            android:textColorHint="@color/ColorDarkGrey"
+            android:fontFamily="@font/trueno_lt"
+            android:background="@drawable/semi_curved_shape"
+            android:layout_marginBottom="12dp"
+            android:drawableLeft="@drawable/ic_phone_android_black_24dp"
+            android:gravity="start" />
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Amount"
+            android:textAlignment="center"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:inputType="numberDecimal"
+            android:textColor="@color/ColorDarkGrey"
+            android:textColorHint="@color/ColorDarkGrey"
+            android:background="@drawable/semi_curved_shape"
+            android:fontFamily="@font/trueno_lt"
+            android:layout_marginBottom="12dp"
+            android:drawablePadding="12sp"
+            android:id="@+id/txxt_amt"
+            android:padding="15sp"
+            android:drawableLeft="@drawable/ic_account_balance_wallet_black_24dp"
+            android:gravity="start" />
+        <EditText
+            android:visibility="gone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Voucher / Pin Code"
+            android:textColor="@color/ColorDarkGrey"
+            android:textColorHint="@color/ColorDarkGrey"
+            android:background="@color/ColorLightGrey"
+            android:layout_marginBottom="12dp"
+            android:textAlignment="center"
+            android:padding="15sp"
+            android:drawablePadding="12sp"
+            android:drawableLeft="@drawable/ic_fiber_pin_black_24dp"
+            android:textSize="18sp"
+            android:inputType="number"
+            android:textStyle="bold"
+            android:id="@+id/txt_voucher"
+            android:gravity="center" />
+
+        <Spinner
+            android:id="@+id/rSwitch"
+            android:padding="10sp"
+            android:backgroundTintMode="add"
+            android:layout_width="match_parent"
+            android:background="@drawable/semi_curved_shape"
+            android:fontFamily="@font/trueno_lt"
+            android:layout_height="wrap_content" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/rSwitch_text"
+            android:fontFamily="@font/trueno_lt"
+            android:textColor="#00000000"
+            android:gravity="center"/>
+
+
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:gravity="center">
+        <ProgressBar
+            android:visibility="invisible"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/mobile_payment_progressBar"/>
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:gravity="center|bottom">
+
+        <Button
+            android:id="@+id/btn_mobile_transfer_continue"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/ColorWhite"
+                android:background="@drawable/round_corner_shape"
+                android:backgroundTint="@color/ColorBlue"
+                android:fontFamily="@font/trueno_sbd"
+                android:layout_margin="12dp"
+                android:textStyle="bold"
+            android:textAlignment="center"
+            android:text="Continue"
+            android:textSize="18sp"
+            android:gravity="center" />
+
+    </LinearLayout>
+
+</LinearLayout>

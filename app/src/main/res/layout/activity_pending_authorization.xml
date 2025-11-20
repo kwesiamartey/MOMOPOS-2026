@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:background="@color/ColorBlue"
+        android:orientation="vertical">
+
+        <ImageView
+            android:layout_width="100dp"
+            android:layout_height="104dp"
+            android:src="@drawable/ic_account_balance_black_24dp" />
+
+        <TextView
+            android:id="@+id/txt_initiate"
+            android:layout_width="200sp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="Pending Authorization"
+                android:fontFamily="@font/poppins_bold"
+            android:textColor="#fffff2"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="20sp">
+        <!-- <EditText
+             android:layout_width="match_parent"
+             android:layout_height="wrap_content"
+             android:hint="Pin Code"
+             android:textSize="18sp"
+             android:textStyle="bold"
+             android:inputType="numberPassword"
+             android:id="@+id/pin_code"
+             android:drawablePadding="12sp"
+             android:drawableLeft="@drawable/ic_fiber_pin_black_24dp" />-->
+        <TextView
+            android:id="@+id/txt_transfer_type"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:drawableLeft="@drawable/ic_check_black_24dp"
+            android:drawablePadding="12sp"
+            android:gravity="start"
+            android:padding="10sp"
+            android:text="Transfer Type"
+            android:textColor="@color/ColorDarkGrey"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txt_bank_account_number"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:drawableLeft="@drawable/ic_check_black_24dp"
+            android:drawablePadding="12sp"
+            android:gravity="start"
+            android:padding="10sp"
+            android:text="Bank Account Number"
+            android:textColor="@color/ColorDarkGrey"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txt_Bank_type"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:drawableLeft="@drawable/ic_check_black_24dp"
+            android:drawablePadding="12sp"
+            android:gravity="start"
+            android:padding="10sp"
+            android:text="Bank Type"
+            android:textColor="@color/ColorDarkGrey"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txt_transfer_amount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:drawableLeft="@drawable/ic_check_black_24dp"
+            android:drawablePadding="12sp"
+            android:gravity="start"
+            android:padding="10sp"
+            android:text="Amount"
+            android:textColor="@color/ColorDarkGrey"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/bank_transfer_verification_code"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textColorHint="@color/ColorDarkGrey"
+            android:textColor="@color/ColorDarkGrey"
+            android:hint="Enter the verification code you received on your phone"
+            android:padding="12sp" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:gravity="center|bottom"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btn_mobile_initiate_canel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@color/ColorRed"
+            android:gravity="center"
+            android:text="Cancel"
+            android:textAlignment="center"
+                android:fontFamily="@font/poppins_bold"
+            android:textColor="@color/ColorWhite"
+            android:textSize="18sp"
+            android:textStyle="normal" />
+
+        <Button
+            android:id="@+id/btn_mobile_initiate_proceed"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@color/ColorBlue"
+            android:gravity="center"
+            android:text="Proceed"
+            android:textAlignment="center"
+                android:fontFamily="@font/poppins_bold"
+            android:textColor="@color/ColorWhite"
+            android:textSize="18sp"
+            android:textStyle="normal" />
+
+    </LinearLayout>
+
+</LinearLayout>

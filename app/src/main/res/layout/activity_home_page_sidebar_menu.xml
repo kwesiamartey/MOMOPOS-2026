@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/ColorBlue"
+        android:padding="12dp">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="18dp"
+            android:textStyle="bold"
+            android:textColor="@color/ColorWhite"
+            android:text="Options"/>
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="15dp">
+        <TextView
+            android:id="@+id/btn_history"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Check Transaction History"
+            android:fontFamily="@font/trueno_lt"
+            android:padding="12dp"
+            android:textStyle="normal"
+            android:textSize="16dp"/>
+
+        <View
+            android:id="@+id/divider0"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="?android:attr/listDivider" />
+
+        <TextView
+            android:id="@+id/btn_home_settlement"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Check Your Settlement History"
+            android:fontFamily="@font/trueno_lt"
+            android:padding="12dp"
+            android:textStyle="normal"
+            android:textSize="16dp"/>
+
+        <View
+            android:id="@+id/divider1"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="?android:attr/listDivider" />
+
+        <TextView
+            android:id="@+id/btn_check_balance"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Check Balance"
+            android:padding="12dp"
+            android:fontFamily="@font/trueno_lt"
+            android:textStyle="normal"
+            android:textSize="16dp"/>
+
+        <View
+            android:id="@+id/divider2"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="?android:attr/listDivider" />
+
+        <TextView
+            android:id="@+id/update_pin_code"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Update Pin"
+            android:fontFamily="@font/trueno_lt"
+            android:padding="12dp"
+            android:textStyle="normal"
+            android:textSize="16dp"/>
+
+        <View
+            android:id="@+id/divider4"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="?android:attr/listDivider" />
+
+        <TextView
+            android:id="@+id/btn_unbind_device"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Unbind Device"
+            android:padding="12dp"
+            android:fontFamily="@font/trueno_lt"
+            android:textStyle="normal"
+            android:textSize="16dp"/>
+
+        <View
+            android:id="@+id/divider5"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="?android:attr/listDivider" />
+
+        <TextView
+            android:id="@+id/btn_log_out"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp"
+            android:text="Log out"
+            android:fontFamily="@font/trueno_sbd"
+            android:textColor="@color/red"
+            android:textStyle="normal"
+            android:textSize="16dp"/>
+    </LinearLayout>
+
+</LinearLayout>

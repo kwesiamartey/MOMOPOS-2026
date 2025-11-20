@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:padding="20sp">
+
+        <TextView
+            android:id="@+id/airtime_successs"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:drawablePadding="24sp"
+            android:fontFamily="@font/trueno_lt"
+            android:drawableLeft="@drawable/ic_check_black_24dp"
+            android:text="      Airtime Successflly disperse"
+            android:textSize="18sp"/>
+
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="right"
+        android:padding="20sp">
+
+        <Button
+            android:id="@+id/btn_buy_close"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@color/ColorLightOrange"
+            android:text="Close"
+            android:fontFamily="@font/trueno_sbd"
+            android:textStyle="normal"
+            android:textColor="@color/ColorWhite"
+            android:padding="8sp"
+            android:textSize="12sp"/>
+
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="20dp"
+            android:background="@color/lightgrey"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_weight="1"
+        android:gravity="center"/>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_weight="1"
+        android:gravity="center">
+        <ImageView
+            android:layout_width="90dp"
+            android:layout_height="90dp"
+            android:layout_marginBottom="20dp"
+            android:src="@drawable/icon"/>
+
+        <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Resetting Device"
+                android:fontFamily="@font/poppins_bold"
+                android:textStyle="bold"
+                android:textSize="18dp"
+                android:textColor="@color/ColorDarkGrey"
+                android:gravity="center" />
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_weight="1">
+
+        <TextView
+                android:id="@+id/resetting_txt"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="18dp"
+                android:textStyle="bold"
+                android:layout_marginBottom="20dp"
+                android:hint=""
+                android:gravity="center"
+                android:textColor="@color/ColorDarkGrey" />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:weightSum="6">
+
+            <EditText
+                android:id="@+id/resetting_verification_code_txts"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_weight="1"
+                android:textSize="24dp"
+                android:elevation="10dp"
+                android:background="@drawable/shape7"
+                android:gravity="center"
+                android:textColor="@color/ColorDarkGrey"
+                android:textColorHint="@color/ColorDarkGrey"
+                android:letterSpacing="0.5"
+                android:hint="000000"
+                android:inputType="number"
+                android:maxLength="6"
+                android:textStyle="bold"/>
+
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:layout_weight="1">
+        <ProgressBar
+            android:id="@+id/verifyProgressBar"
+            android:visibility="invisible"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center|bottom">
+
+        <Button
+            android:id="@+id/resettingBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+                android:background="@drawable/round_corner_shape"
+                android:backgroundTint="@color/ColorBlue"
+                android:fontFamily="@font/poppins_regular"
+                android:textStyle="bold"
+            android:text="Reset Device"
+            android:textSize="18dp"
+            android:textColor="#fff"/>
+
+    </LinearLayout>
+
+
+
+</LinearLayout>

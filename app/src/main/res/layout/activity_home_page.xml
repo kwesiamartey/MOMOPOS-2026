@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+        <variable
+                name="profile"
+                type="com.payswitch.momopos.userProfile.UserProfile" />
+    </data>
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+            android:id="@+id/swpieRefresh"
+            android:background="#F6F4F4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+    <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#F6F4F4"
+            android:weightSum="3"
+            android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/ColorDeepBlue"
+            android:gravity="right"
+            android:visibility="gone"
+            android:orientation="horizontal">
+            <TextView
+                android:id="@+id/menu"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/white"
+                android:layout_marginEnd="14dp"
+                android:layout_marginStart="14dp"
+                android:layout_marginTop="14dp"
+                android:drawableEnd="@drawable/ic_menu_black_24dp"/>
+        </LinearLayout>
+
+        <LinearLayout
+                android:id="@+id/top_header"
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:layout_weight="1"
+                android:background="@color/ColorDeepBlue"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+
+            <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="180dp"
+                    android:paddingLeft ="12dp"
+                    android:paddingRight ="12dp"
+                    android:paddingBottom ="12dp"
+                    android:gravity="center|left|bottom"
+                    android:orientation="vertical">
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center">
+                    <ProgressBar
+                            android:id="@+id/todays_sales_progressbar"
+                            android:layout_width="35dp"
+                            android:layout_height="35dp"/>
+                </LinearLayout>
+
+                <TextView
+                        android:id="@+id/todays_sales"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/todays_sales"
+                        android:gravity="center"
+                        android:textSize="16dp"
+                        android:fontFamily="@font/trueno_sbd"
+                        android:textColor="#eee" />
+
+                <TextView
+                        android:id="@+id/todays_sales_amt"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="0.00"
+                        android:textSize="20sp"
+                        android:singleLine="true"
+                        android:ellipsize="end"
+                        android:gravity="center"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="24dp"
+                        android:fontFamily="@font/trueno_sbd"
+                        android:textColor="@color/white" />
+
+                <TextView
+                        android:id="@+id/user_full_name"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textSize="18sp"
+                        android:ellipsize="end"
+                        android:forceHasOverlappingRendering="true"
+                        android:singleLine="true"
+                        android:hint="Merchant name:"
+                        android:layout_marginBottom="4dp"
+                        android:fontFamily="@font/trueno_sbd"
+                        android:textColorHint="@color/white"
+                        android:text="@{profile.user_full_name}"
+                        android:textColor="@color/ColorWhite"
+                        android:autoSizeTextType="uniform"
+                        android:textStyle="bold" />
+
+                <TextView
+                        android:id="@+id/app_phone_number"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:forceHasOverlappingRendering="true"
+                        android:text="@{profile.app_phone_number}"
+                        android:textColor="@color/ColorWhite"
+                        android:hint="phone number"
+                        android:textColorHint="@color/white"
+                        android:textSize="12dp"
+                        android:visibility="gone"
+                        android:textStyle="normal" />
+
+                <TextView
+                        android:id="@+id/app_user_merchantid"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="Merchant id:"
+                        android:forceHasOverlappingRendering="true"
+                        android:text="@{profile.app_user_merchantid}"
+                        android:textColor="@color/ColorWhite"
+                        android:textSize="14dp"
+                        android:ellipsize="end"
+                        android:visibility="gone"
+                        android:fontFamily="@font/poppins_regular"
+                        android:textColorHint="@color/white"
+                        android:textStyle="normal" />
+                <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="Telephone"
+                        android:forceHasOverlappingRendering="true"
+                        android:text="@{profile.app_phone_number}"
+                        android:textColor="@color/ColorWhite"
+                        android:textSize="14dp"
+                        android:ellipsize="end"
+                        android:fontFamily="@font/trueno_lt"
+                        android:textColorHint="@color/white"
+                        android:textStyle="normal" />
+            </LinearLayout>
+
+        </LinearLayout>
+        <LinearLayout
+                android:id="@+id/top_overview"
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:paddingLeft="12dp"
+                android:paddingRight="12dp"
+                android:paddingTop="12dp"
+                android:layout_weight="1"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+            <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Overview"
+                    android:textSize="16dp"
+                    android:fontFamily="@font/trueno_sbd"
+                    android:textColor="@color/black"
+                    android:layout_marginBottom="4dp"
+                    android:textStyle="bold" />
+
+            <include
+                    android:id="@+id/today_saleeee"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/poppins_bold"
+                    layout="@layout/activity_tadays_sales"
+                    app:layout_constraintTop_toBottomOf="@+id/linearLayout2"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintBottom_toTopOf="@+id/imageView" />
+
+            <include
+                    android:id="@+id/trans_over_diff"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_gravity="center"
+                    layout="@layout/activity_transaction_overview" />
+
+
+        </LinearLayout>
+        <LinearLayout
+                android:id="@+id/bottom_buttons"
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginTop="8dp"
+                android:gravity="center"
+                android:paddingLeft="12dp"
+                android:paddingRight="12dp"
+                android:layout_weight="1">
+
+            <androidx.cardview.widget.CardView
+                android:visibility="gone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="20dp"
+                android:layout_marginStart="34dp"
+                android:layout_marginEnd="34dp"
+                android:elevation="1dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingLeft="18dp"
+                    android:paddingRight="18dp"
+                    android:paddingTop="14dp"
+                    android:textSize="16sp"
+                    android:gravity="center"
+                    android:paddingBottom="14dp"
+                    android:fontFamily="@font/trueno_lt"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:background="@color/ColorDeepBlue"
+                    android:text="Receive payment"/>
+
+            </androidx.cardview.widget.CardView>
+
+            <include
+                    android:id="@+id/services_List"
+                    layout="@layout/activity_payment_settlement_transfer" />
+
+        </LinearLayout>
+
+        <androidx.coordinatorlayout.widget.CoordinatorLayout
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:background="#FFFFFF"
+            android:gravity="center_vertical"
+            tools:context=".MainActivity">
+
+            <com.google.android.material.bottomappbar.BottomAppBar
+                android:id="@+id/bottom_app_bar"
+                style="@style/Widget.MaterialComponents.BottomAppBar.PrimarySurface"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_gravity="bottom"
+                android:gravity="center_vertical"
+                app:fabCradleMargin="0dp"
+                app:contentInsetLeft="0dp"
+                app:contentInsetStart="0dp"
+                app:contentInsetRight="0dp"
+                app:contentInsetEnd="0dp"
+                app:fabCradleRoundedCornerRadius="0dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent">
+
+                <include
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:id="@+id/bottom_icons"
+                    layout="@layout/bottom_nav_icons" />
+
+            </com.google.android.material.bottomappbar.BottomAppBar>
+
+        </androidx.coordinatorlayout.widget.CoordinatorLayout>
+    </LinearLayout>
+</androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+</layout>

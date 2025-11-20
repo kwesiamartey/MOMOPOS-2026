@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#fffff2"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:background="@color/ColorBlue"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <ImageView
+            android:layout_width="100dp"
+            android:layout_height="104dp"
+            android:src="@drawable/ic_account_balance_black_24dp" />
+
+        <TextView
+            android:id="@+id/txt_initiate"
+            android:layout_width="200sp"
+            android:layout_height="wrap_content"
+            android:text="Recieve Money From All Network"
+            android:textColor="#fffff2"
+                android:fontFamily="@font/trueno_sbd"
+            android:gravity="center"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="20sp">
+        <!-- <EditText
+             android:layout_width="match_parent"
+             android:layout_height="wrap_content"
+             android:hint="Pin Code"
+             android:textSize="18sp"
+             android:textStyle="bold"
+             android:inputType="numberPassword"
+             android:id="@+id/pin_code"
+             android:drawablePadding="12sp"
+             android:drawableLeft="@drawable/ic_fiber_pin_black_24dp" />-->
+        <EditText
+            android:id="@+id/txt_pin_code"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:drawableLeft="@drawable/ic_fiber_pin_black_24dp"
+            android:drawablePadding="12sp"
+            android:gravity="start"
+            android:hint="App Pin Code"
+            android:fontFamily="@font/trueno_lt"
+            android:background="@drawable/semi_curved_shape"
+            android:layout_marginBottom="10dp"
+            android:inputType="number"
+            android:padding="15sp"
+            android:textAlignment="center"
+            android:textColor="@color/ColorDarkGrey"
+            android:textSize="18sp"
+            android:textStyle="normal" />
+
+        <EditText
+            android:id="@+id/txt_account_number"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:drawableLeft="@drawable/ic_account_balance_black_24dp"
+            android:drawableTint="@color/colorBlack"
+            android:drawablePadding="12sp"
+            android:gravity="start"
+            android:hint="Bank Account Number"
+            android:inputType="number"
+            android:padding="15sp"
+            android:fontFamily="@font/trueno_lt"
+            android:background="@drawable/semi_curved_shape"
+            android:layout_marginBottom="10dp"
+            android:textAlignment="center"
+            android:textColor="@color/ColorDarkGrey"
+            android:textSize="18sp"
+            android:textStyle="normal" />
+
+        <EditText
+            android:id="@+id/txt_amt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:drawableLeft="@drawable/ic_account_balance_wallet_black_24dp"
+            android:drawableTint="@color/colorBlack"
+            android:drawablePadding="12sp"
+            android:gravity="start"
+            android:hint="Amount"
+            android:inputType="numberDecimal"
+            android:fontFamily="@font/trueno_lt"
+            android:background="@drawable/semi_curved_shape"
+            android:layout_marginBottom="10dp"
+            android:padding="15sp"
+            android:textColor="@color/ColorDarkGrey"
+            android:textSize="18sp"
+            android:textStyle="normal" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:gravity="center|bottom"
+        android:orientation="horizontal">
+
+
+        <Button
+            android:id="@+id/btn_mobile_initiate_continue"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@color/ColorBlue"
+            android:gravity="center"
+            android:text="Continue"
+            android:fontFamily="@font/trueno_sbd"
+            android:textAlignment="center"
+            android:textColor="@color/ColorWhite"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+</LinearLayout>
